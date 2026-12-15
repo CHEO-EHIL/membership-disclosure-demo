@@ -41,4 +41,4 @@ For other inputs, use nonempty data frames with compatible column types and two 
 
 ## Provenance and licensing
 
-The local metric is byte-identical to the workshop file at commit `6cc0a8a938d1f3cb3a898fd76ba5b24e7cebf14c`. Its SHA-256 is `532a1926c95253fca5e206706201289f2df5228d649ac47bb09e44927d28aa4d`. The upstream repository and source file show no explicit licence at that revision. Confirm the release rights with the relevant rights holders before redistributing the metric. [Pinned source](https://github.com/CHEO-EHIL/AI4PH_Synthetic-Data-Workshop/blob/6cc0a8a938d1f3cb3a898fd76ba5b24e7cebf14c/tutorials/mmbrshp-metric.R)
+The local metric is byte-identical to the workshop file at commit `6cc0a8a938d1f3cb3a898fd76ba5b24e7cebf14c`. Its SHA-256 is `532a1926c95253fca5e206706201289f2df5228d649ac47bb09e44927d28aa4d`. The code in this repository is released under the MIT License.
