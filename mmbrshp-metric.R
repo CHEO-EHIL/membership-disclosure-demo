@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 ## This is a function to measure membership disclosure ##
 
 library(arules)
