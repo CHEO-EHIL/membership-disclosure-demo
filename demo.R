@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
 script_dir <- dirname(normalizePath(sub("^--file=", "", script_arg), mustWork = TRUE))
 suppressPackageStartupMessages(source(file.path(script_dir, "mmbrshp-metric.R")))
