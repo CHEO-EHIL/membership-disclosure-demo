@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: MIT -->
+
 # Membership disclosure demonstration
 
 `demo.R` runs the AI4PH workshop's `calc.mmbrshp()` on 48 records simulated in R. It compares exact matches on shared categorical, numeric and date columns after the metric's discretization step. The workshop's COVID-19 tutorial uses PySDG upstream to prepare and generate data. This demonstration supplies the three input data frames directly. [COVID-19 tutorial](https://github.com/CHEO-EHIL/AI4PH_Synthetic-Data-Workshop/blob/6cc0a8a938d1f3cb3a898fd76ba5b24e7cebf14c/tutorials/AI4PH-synthetic-data_covid19.Rmd)
